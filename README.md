@@ -1,3 +1,137 @@
+# 🧠 AI Text Detector & Analysis System
+
+![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
+![PyTorch](https://img.shields.io/badge/PyTorch-Deep%20Learning-red)
+![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green)
+![Next.js](https://img.shields.io/badge/Next.js-Frontend-black)
+![License](https://img.shields.io/badge/License-MIT-yellow)
+
+---
+
+## 📌 Overview
+
+An advanced **AI-powered text analysis system** that detects whether content is **AI-generated or human-written** using a **hybrid architecture** combining:
+
+* 🤖 Transformer-based deep learning
+* ✍️ Stylometric feature analysis
+* 📊 Machine learning classification
+
+It also includes:
+
+* Grammar checking
+* Style analysis
+* Plagiarism detection
+
+---
+
+## 🎯 Key Features
+
+✨ AI vs Human Detection
+✨ Hybrid Model (DeBERTa + Stylometry)
+✨ Grammar & Writing Feedback
+✨ Plagiarism Detection
+✨ Long Document Support (Chunking)
+✨ Chrome Extension Integration
+✨ GPU Acceleration (CUDA)
+
+---
+
+## 🏗️ System Architecture
+
+<img width="7007" height="810" alt="image" src="https://github.com/user-attachments/assets/24e44f57-3489-4580-8540-63e3f13bdc43" />
+
+
+## 🔄 Pipeline
+
+<img width="8192" height="993" alt="image" src="https://github.com/user-attachments/assets/133f61cb-7c9c-40ce-bd6a-e1c6d1e32837" />
+
+
+## 🧩 Core Modules
+
+### 🧠 AI Detection Engine
+
+* Uses **DeBERTa Transformer**
+* Extracts contextual embeddings
+* Works as semantic understanding layer
+
+---
+
+### ✍️ Stylometric Analysis
+
+* Captures writing style patterns:
+
+  * Sentence length
+  * Word complexity
+  * Vocabulary richness
+  * Punctuation usage
+
+---
+
+### 📊 Grammar Analysis
+
+* Powered by **LanguageTool**
+* Detects grammatical errors
+* Suggests corrections
+
+---
+
+### 📚 Plagiarism Detection
+
+* Integrated with external API
+* Detects similarity with online content
+* Returns plagiarism score
+
+---
+
+### ⚡ ML Infrastructure
+
+* Hybrid model:
+
+  * Deep Learning + Traditional ML
+* Supports:
+
+  * GPU (CUDA)
+  * Large text processing
+
+---
+
+## 🛠️ Tech Stack
+
+### 🔹 Backend
+
+* FastAPI
+* PyTorch
+* Hugging Face Transformers
+* scikit-learn
+* spaCy
+* NumPy
+
+---
+
+### 🔹 Frontend
+
+* Next.js
+* React
+
+---
+
+### 🔹 Other
+
+* CUDA (GPU acceleration)
+* LanguageTool (Grammar checking)
+* External API (Plagiarism)
+
+---
+
+## 🔮 Future Scope
+
+* Multilingual support
+* Explainable AI (highlight AI text)
+* Real-time editor integration
+* Improved long-text understanding
+* Continuous model updates
+
+
 ## 🚀 Steps to Run the Project (Local)
 
 ### 1️⃣ Clone the repository
